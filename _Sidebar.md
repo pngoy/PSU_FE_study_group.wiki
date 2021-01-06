@@ -6,6 +6,7 @@
 ## Table of Content
 ### 1. [Study Schedules](https://github.com/pngoy/PSU_FE_study_group/wiki/Schedule)
 
+### x. [Study Resource](https://github.com/pngoy/PSU_FE_study_group/wiki/Resource)
 
 
 
