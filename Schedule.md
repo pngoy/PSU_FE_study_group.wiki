@@ -4,10 +4,9 @@
 
 
 ## 2021 PSU FE:EE
-<center><img src="https://github.com/pngoy/PSU_FE_study_group/blob/main/PSU%202021_FE_EE%20Study%20Schedule%20-%20Sheet1.pdf" alt="Schedule"></center>
-      
+<embed src="https://github.com/pngoy/PSU_FE_study_group/blob/main/PSU%202021_FE_EE%20Study%20Schedule%20-%20Sheet1.pdf" type="application/pdf" />      
 
 ## Schedule Chart
-<center><img src="https://github.com/pngoy/PSU_FE_study_group/blob/main/PSU%202021_FE_EE%20Study%20Schedule%20-%20Chart1.pdf" alt="Chart"></center>
+<embed src="https://github.com/pngoy/PSU_FE_study_group/blob/main/PSU%202021_FE_EE%20Study%20Schedule%20-%20Chart1.pdf" type="application/pdf" />
       
 
