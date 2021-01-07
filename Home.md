@@ -18,6 +18,7 @@ Please Message me if you are interested in collaborating with the Wiki.
 -----------------------------------------------------------------------------------------------------------------------------------------
 # 2. Starts with Calculator Requirements
 [Calculator](https://www.ppehq.com/best-calculator-for-fe-exam.html)
+
 [Fx115 Calculator Manuals](https://www.casioeducation.com/resource/pdfs/fx115ms_training_guide.pdf)
 
 -----------------------------------------------------------------------------------------------------------------------------------------
