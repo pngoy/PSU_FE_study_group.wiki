@@ -24,8 +24,12 @@
 [Schedule Chart](https://github.com/pngoy/PSU_FE_study_group/blob/main/PSU%202021_FE_EE%20Study%20Schedule%20-%20Chart1.pdf)
 
 -----------------------------------------------------------------------------------------------------------------------------------------
-# 5. Start
-#Mathematic
+# 5. Start 
+Please download both the exam reference book and the Practice Exam.
+As week Progress through the weeks I will do my best to post solutions. 
+Please Use Discord as a form of communications.
+
+# Mathematic
 
 -----------------------------------------------------------------------------------------------------------------------------------------
 # x. Resource
