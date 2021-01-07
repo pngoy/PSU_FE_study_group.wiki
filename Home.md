@@ -26,10 +26,10 @@
 -----------------------------------------------------------------------------------------------------------------------------------------
 # 5. Start 
 Please download both the exam reference book and the Practice Exam.
-As week Progress through the weeks I will do my best to post solutions. 
 
+As week the progress, I will do my best to post solutions.
 
-# Mathematic
+I will Starts Posting the Solution on the "Table of Content" to avoid clusters on this Wiki
 
 -----------------------------------------------------------------------------------------------------------------------------------------
 # x. Resource
