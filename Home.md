@@ -27,7 +27,7 @@
 # 5. Start 
 Please download both the exam reference book and the Practice Exam.
 As week Progress through the weeks I will do my best to post solutions. 
-Please Use Discord as a form of communications.
+
 
 # Mathematic
 
