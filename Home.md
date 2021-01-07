@@ -25,7 +25,7 @@
 
 -----------------------------------------------------------------------------------------------------------------------------------------
 # 5. Start 
-Please download both the exam reference book and the Practice Exam.
+Please download both the "Exam Reference Book" and the "Practice Exam." at the bottom in resources.
 
 As week the progress, I will do my best to post solutions.
 
@@ -34,7 +34,9 @@ I will Starts Posting the Solution on the "Table of Content" to avoid clusters o
 -----------------------------------------------------------------------------------------------------------------------------------------
 # x. Resource
 [Study Resource](https://github.com/pngoy/PSU_FE_study_group/wiki/Resource)
+
 [Complete Practice Exam](https://github.com/pngoy/PSU_FE_study_group/blob/main/FE%20Practice%20Exam.pdf)
+
 [Handbooks](https://github.com/pngoy/PSU_FE_study_group/blob/main/FE%20Handbook%209p5.pdf)
 
 -----------------------------------------------------------------------------------------------------------------------------------------
