@@ -1,9 +1,9 @@
 <html>
 <body>
 
-# Welcome to the PSU_FE_study_group wiki!\
+# Welcome to the PSU_FE_study_group wiki!
 Please Use Discord as a form of communications.\
-[FE:EE](https://discord.com/channels/787008958074191902/787008958074191907)\
+Our discord is [FE:EE](https://discord.com/channels/787008958074191902/787008958074191907)\
 I am open to any recommendation for changes to improve this Github-Wiki.\
 Please Message me if you are interested in collaborating with the Wiki.
 
@@ -13,9 +13,8 @@ Please Message me if you are interested in collaborating with the Wiki.
 
 -----------------------------------------------------------------------------------------------------------------------------------------
 # 2. Starts with Calculator Requirements
-[Calculator](https://www.ppehq.com/best-calculator-for-fe-exam.html)
-
-[Fx115 Calculator Manuals](https://www.casioeducation.com/resource/pdfs/fx115ms_training_guide.pdf)
+[Calculator](https://www.ppehq.com/best-calculator-for-fe-exam.html)\
+[Fx115 Calculator Manuals](https://www.casioeducation.com/resource/pdfs/fx115ms_training_guide.pdf)\
 
 -----------------------------------------------------------------------------------------------------------------------------------------
 # 3. Passing Requirements
@@ -23,27 +22,21 @@ Please Message me if you are interested in collaborating with the Wiki.
 
 -----------------------------------------------------------------------------------------------------------------------------------------
 # 4. Proposal Schedule
-[Proposal Study Schedule](https://github.com/pngoy/PSU_FE_study_group/blob/main/FE_EE%20Study%20Schedule%20Proposal.pdf)
-
-[2021 PSU FE:EE](https://github.com/pngoy/PSU_FE_study_group/blob/main/PSU%202021_FE_EE%20Study%20Schedule%20-%20Sheet1.pdf)
-
-[Schedule Chart](https://github.com/pngoy/PSU_FE_study_group/blob/main/PSU%202021_FE_EE%20Study%20Schedule%20-%20Chart1.pdf)
+[Proposal Study Schedule](https://github.com/pngoy/PSU_FE_study_group/blob/main/FE_EE%20Study%20Schedule%20Proposal.pdf)\
+[2021 PSU FE:EE](https://github.com/pngoy/PSU_FE_study_group/blob/main/PSU%202021_FE_EE%20Study%20Schedule%20-%20Sheet1.pdf)\
+[Schedule Chart](https://github.com/pngoy/PSU_FE_study_group/blob/main/PSU%202021_FE_EE%20Study%20Schedule%20-%20Chart1.pdf)\
 
 -----------------------------------------------------------------------------------------------------------------------------------------
 # 5. Start 
-Please download both the "Exam Reference Book" and the "Practice Exam." at the bottom in resources.
-
-As week the progress, I will do my best to post solutions.
-
-I will Starts Posting the Solution on the "Table of Content" to avoid clusters on this Wiki
+Please download both the "Exam Reference Book" and the "Practice Exam." at the bottom in resources.\
+As week the progress, I will do my best to post solutions.\
+I will Starts Posting the Solution on the "Table of Content" to avoid clusters on this Wiki\
 
 -----------------------------------------------------------------------------------------------------------------------------------------
 # x. Resource
-[Study Resource](https://github.com/pngoy/PSU_FE_study_group/wiki/Resource)
-
-[Complete Practice Exam](https://github.com/pngoy/PSU_FE_study_group/blob/main/FE%20Practice%20Exam.pdf)
-
-[Handbooks](https://github.com/pngoy/PSU_FE_study_group/blob/main/FE%20Handbook%209p5.pdf)
+[Study Resource](https://github.com/pngoy/PSU_FE_study_group/wiki/Resource)\
+[Complete Practice Exam](https://github.com/pngoy/PSU_FE_study_group/blob/main/FE%20Practice%20Exam.pdf)\
+[Handbooks](https://github.com/pngoy/PSU_FE_study_group/blob/main/FE%20Handbook%209p5.pdf)\
 
 -----------------------------------------------------------------------------------------------------------------------------------------
 
