@@ -1,4 +1,4 @@
-# [Home wiki](https://github.com/pngoy/PSU_FE_study_group/wiki)
+# [PSU_FE_study_group Wiki](https://github.com/pngoy/PSU_FE_study_group/wiki)
 
 ## Table Of Content
 
