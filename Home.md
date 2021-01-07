@@ -3,14 +3,15 @@
 
 # Welcome to the PSU_FE_study_group wiki!
 
-# Table of Content
 -----------------------------------------------------------------------------------------------------------------------------------------
 # 1. Starts with Calculator Requirements
+
 -----------------------------------------------------------------------------------------------------------------------------------------
 [Calculator](https://www.ppehq.com/best-calculator-for-fe-exam.html)
 
 -----------------------------------------------------------------------------------------------------------------------------------------
 # 2. Study Schedules
+
 -----------------------------------------------------------------------------------------------------------------------------------------
 [Proposal Study Schedule](https://github.com/pngoy/PSU_FE_study_group/blob/main/FE_EE%20Study%20Schedule%20Proposal.pdf)
 
@@ -19,7 +20,9 @@
 [Schedule Chart](https://github.com/pngoy/PSU_FE_study_group/blob/main/PSU%202021_FE_EE%20Study%20Schedule%20-%20Chart1.pdf)
 
 -----------------------------------------------------------------------------------------------------------------------------------------
-### [Mathematic](https://github.com/pngoy/PSU_FE_study_group/wiki/math)
+Get ready for the works.
+
+### Mathematic
 
 -----------------------------------------------------------------------------------------------------------------------------------------
 ### x. [Study Resource](https://github.com/pngoy/PSU_FE_study_group/wiki/Resource)
