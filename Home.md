@@ -28,14 +28,15 @@ Please Message me on discord server, if you are interested in collaborating with
 
 -----------------------------------------------------------------------------------------------------------------------------------------
 # 5. Start 
-Please download both the "Exam Reference Book" and the "Practice Exam." at the bottom in resources.\
+Please download both the [Reference Handbooks](https://github.com/pngoy/PSU_FE_study_group/blob/main/FE%20Handbook%209p5.pdf)
+and the [Complete Practice Exam](https://github.com/pngoy/PSU_FE_study_group/blob/main/FE%20Practice%20Exam.pdf)\
 As week the progress, I will do my best to post solutions.\
 I will Starts Posting the Solution on the "Table of Content" to avoid clusters on this Wiki
 
 -----------------------------------------------------------------------------------------------------------------------------------------
 # x. Resource
 [Complete Practice Exam](https://github.com/pngoy/PSU_FE_study_group/blob/main/FE%20Practice%20Exam.pdf)\
-[Handbooks](https://github.com/pngoy/PSU_FE_study_group/blob/main/FE%20Handbook%209p5.pdf)
+[Reference Handbooks](https://github.com/pngoy/PSU_FE_study_group/blob/main/FE%20Handbook%209p5.pdf)
 
 -----------------------------------------------------------------------------------------------------------------------------------------
 
