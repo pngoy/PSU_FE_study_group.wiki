@@ -34,7 +34,6 @@ I will Starts Posting the Solution on the "Table of Content" to avoid clusters o
 
 -----------------------------------------------------------------------------------------------------------------------------------------
 # x. Resource
-[Study Resource](https://github.com/pngoy/PSU_FE_study_group/wiki/Resource)\
 [Complete Practice Exam](https://github.com/pngoy/PSU_FE_study_group/blob/main/FE%20Practice%20Exam.pdf)\
 [Handbooks](https://github.com/pngoy/PSU_FE_study_group/blob/main/FE%20Handbook%209p5.pdf)
 
